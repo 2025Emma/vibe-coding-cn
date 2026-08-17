@@ -235,6 +235,7 @@ EOF
 ## 相关资源
 
 - [Skills 生成器](https://github.com/yusufkaraaslan/Skill_Seekers) - 把任何资料转为 AI Skills
+- [UIZZE anti-ui-slop Skill](https://uizze.com/.well-known/agent-skills/anti-ui-slop/SKILL.md) - 面向 Claude Code、Codex、Cursor、Copilot 等 coding agent 的免费 UI 质量技能：研究真实界面、定义设计契约、覆盖必要状态，并在交付前执行 UI finish gate；完整工作流基于 800,000+ 个真实 web/iOS 界面
 - [元技能文件](./claude-skills/SKILL.md) - 生成 Skills 的 Skills
 - [提示词库](../prompts/) - 更细粒度的提示词集合
 - [Claude Code 指南](./claude-code-guide/SKILL.md) - Claude Code 使用最佳实践
