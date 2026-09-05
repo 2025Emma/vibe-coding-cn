@@ -152,6 +152,7 @@ TRANSLATED CONTENT:
 *   **虚拟环境 (.venv)**: 强烈推荐使用，可实现项目环境的一键配置与隔离，特别适用于 Python 开发。
 *   [**Cursor**](https://cursor.com/): 已经占领用户心智高地，人尽皆知。
 *   [**Warp**](https://www.warp.dev/): 集成 AI 功能的现代化终端，能有效提升命令行操作和错误排查的效率。
+*   [**Moku**](https://github.com/wilsen0/moku): 专为 AI 编程打造的跨平台终端工作区。自动扫描并一键续接远端主机上的 Claude Code、Codex、OpenCode 等会话，搭载自研高性能 Rust 终端核心（28 MB/s ANSI 吞吐）、Mosh 抗掉线漫游与 iOS 灵动岛状态监控。
 *   [**Neovim (nvim)**](https://github.com/neovim/neovim): 一款高性能的现代化 Vim 编辑器，拥有丰富的插件生态，是键盘流开发者的首选。
 *   [**LazyVim**](https://github.com/LazyVim/LazyVim): 基于 Neovim 的配置框架，预置了 LSP、代码补全、调试等全套功能，实现了开箱即用与深度定制的平衡。
 
