@@ -241,6 +241,7 @@
     *   [**通用项目架构模板**](./i18n/zh/documents/Templates%20and%20Resources/通用项目架构模板.md): 提供多种项目类型的标准目录结构与最佳实践。
     *   [**Augment MCP 配置文档**](./i18n/zh/documents/Tutorials%20and%20Guides/auggie-mcp配置文档.md): Augment 上下文引擎的详细配置说明。
     *   [**system_prompts 集合**](./i18n/zh/prompts/system_prompts/): 用于指导 AI 开发的系统提示词，包含多个版本的开发规范与思维框架。
+    *   [**API 网关选型与接入指南**](./i18n/zh/documents/Tutorials%20and%20Guides/API网关选型与接入指南.md): 给 Claude Code / Codex CLI 选择并接入第三方 API 网关的完整方法论：选型五标准、接入步骤、报错排查与避坑清单。
 
 ---
 
